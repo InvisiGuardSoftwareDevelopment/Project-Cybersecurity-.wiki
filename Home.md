@@ -2,23 +2,11 @@
 
 Welcome to the official GitHub Wiki of **InvisiGuard Software Development LLC**. This page serves as a resource for understanding who we are, what we do, and how you can collaborate with us. Our company focuses on delivering high-quality, secure, and innovative software solutions designed to protect digital environments and drive business growth.
 
-## Table of Contents
-
-- [[About Us](https://chatgpt.com/?model=auto#about-us)](#about-us)
-- [[Our Mission](https://chatgpt.com/?model=auto#our-mission)](#our-mission)
-- [[Key Services & Products](https://chatgpt.com/?model=auto#key-services--products)](#key-services--products)
-- [[Our Technology Stack](https://chatgpt.com/?model=auto#our-technology-stack)](#our-technology-stack)
-- [[Contributing to InvisiGuard Projects](https://chatgpt.com/?model=auto#contributing-to-invisiguard-projects)](#contributing-to-invisiguard-projects)
-- [[Licensing & Legal](https://chatgpt.com/?model=auto#licensing--legal)](#licensing--legal)
-- [[Contact Us](https://chatgpt.com/?model=auto#contact-us)](#contact-us)
-
----
-
 ## About Us
 
 **InvisiGuard Software Development LLC** is a cybersecurity-focused software development company dedicated to delivering innovative, scalable, and secure software solutions. We specialize in AI-driven security tools, enterprise-level applications, and custom software development to help businesses protect their critical data and streamline operations.
 
-Founded in [Year], InvisiGuard’s mission has always been to leverage cutting-edge technology to tackle today’s digital threats, from malware protection to complex data privacy challenges.
+Founded in [2024], InvisiGuard’s mission has always been to leverage cutting-edge technology to tackle today’s digital threats, from malware protection to complex data privacy challenges.
 
 ---
 
